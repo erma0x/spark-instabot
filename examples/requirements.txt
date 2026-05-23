@@ -1,2 +1,2 @@
-instagrapi==1.15.5
+instagrapi==2.6.9
 Pillow>=8.1.1
